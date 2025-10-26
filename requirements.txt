@@ -1,0 +1,5 @@
+pyrogram==2.0.106
+pytgcalls==0.0.35
+yt-dlp
+ffmpeg-python
+tgcrypto
